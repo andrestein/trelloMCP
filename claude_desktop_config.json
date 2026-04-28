@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "trello": {
+      "command": "/Users/andresgranda/Documents/MCP/taller/trello-mcp/.venv/bin/python3",
+      "args": ["/Users/andresgranda/Documents/MCP/taller/trello-mcp/server.py"],
+      "env": {
+        "TRELLO_API_KEY": "TU_API_KEY_AQUI",
+        "TRELLO_TOKEN": "TU_TOKEN_AQUI"
+      }
+    }
+  }
+}
